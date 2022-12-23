@@ -13,7 +13,7 @@ include <iostream>
 
 int main() {
     int n;
-    std::cout << "정수를 입력하세요";
+    std::cout << "정수를 입력하세요" << '\n';  // 줄바꿈 - std::endl; 안써도 됨
     std::cin >> n;
     std::cout << n;  // 받은 n을 그대로 출력
     return 0;
