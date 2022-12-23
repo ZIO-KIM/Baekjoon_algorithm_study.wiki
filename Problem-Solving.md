@@ -17,6 +17,7 @@ int main() {
     std::cin >> n;
     std::cout << n;  // 받은 n을 그대로 출력
     return 0;
+}
 ```  
 
 ## 반복문
