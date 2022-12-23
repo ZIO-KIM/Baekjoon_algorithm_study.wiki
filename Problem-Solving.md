@@ -10,7 +10,7 @@
 
 ```c++
 include <iostream>
-using namespace std;  // 기본적인 c++ 프로그래밍에서 추천하지 않는다.
+using namespace std;  // 기본적으로 C++ 프로그래밍에서 추천하지 않는다.
 
 int variable;
 cout << "출력하고자 하는 문자열 << '\n';  // std::endl 쓰지 않는 것 추천
