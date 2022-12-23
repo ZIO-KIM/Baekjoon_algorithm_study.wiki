@@ -9,10 +9,12 @@
 기본적인 입출력의 구조는 아래와 같다.  
 
 ```c++
+/* 예제: 입력 받은 그대로 출력하기 */
 include <iostream>
 
 int main() {
     int n;
+    // 문제 풀이에 아래 라인은 필요없음
     std::cout << "정수를 입력하세요" << '\n';  // 줄바꿈 - std::endl; 안써도 됨
     std::cin >> n;
     std::cout << n;  // 받은 n을 그대로 출력
