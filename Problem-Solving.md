@@ -10,13 +10,13 @@
 
 ```c++
 include <iostream>
-using namespace std;  // 기본적으로 C++ 프로그래밍에서 추천하지 않는다.
 
-int variable;
-cout << "출력하고자 하는 문자열 << '\n';  // std::endl 쓰지 않는 것 추천
-cin >> variable;
-
-return 0;
+int main() {
+    int n;
+    std::cout << "정수를 입력하세요";
+    std::cin >> n;
+    std::cout << n;  // 받은 n을 그대로 출력
+    return 0;
 ```  
 
 ## 반복문
