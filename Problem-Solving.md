@@ -30,4 +30,26 @@ int main() {
 
 ## 반복문
 
+기본적인 반복문의 구조는 아래와 같다.  
+
+```c++
+// 백준 15552번 빠른 A+B 문제
+#include <iostream>
+using namespace std;
+
+int main() {
+  ios::sync_with_stdio(false);
+  cin.tie(nullptr);
+
+  int T;
+  cin >> T;
+  for (int i=0; i<T; i++) {
+    int a, b;
+    cin >> a >> b;
+    cout << a+b << '\n';
+  }
+  return 0;
+}
+```  
+
 ## 조건문
