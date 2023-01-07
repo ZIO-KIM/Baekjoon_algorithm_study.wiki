@@ -14,8 +14,8 @@ include <iostream>
 
 int main() {
     // 조금이라도 시간을 아끼기 위해 다음 두 라인을 main function에 추가
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
+    std::ios::sync_with_stdio(false);
+    std::cin.tie(nullptr);
 
     int n;
     // 문제 풀이에 아래 라인은 필요없음
